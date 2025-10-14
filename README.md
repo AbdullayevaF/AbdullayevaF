@@ -78,6 +78,6 @@
 
 ### 🧩 LeetCode Stats  
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/YOURLEETCODEUSERNAME?theme=dark&font=Karma&ext=contest)  
+![LeetCode Stats](https://leetcode.com/progress/)  
 
 <p align="center">✨Design with empathy, code with purpose! </p>
